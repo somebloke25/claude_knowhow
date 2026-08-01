@@ -1,0 +1,7 @@
+Plugins are combination of skills, sub-agents to perform a specific task
+
+In the demo we used the data plugin and performed data exploration, cleanup , build a dashboard, visualize using the /command 
+
+ex /build-dashboard
+
+
